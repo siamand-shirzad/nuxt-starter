@@ -1,0 +1,52 @@
+{
+  "name": "nuxt-modern-starter",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@dargmuesli/nuxt-cookie-control": "^9.1.29",
+    "@lucide/vue": "^1.17.0",
+    "@nuxtjs/i18n": "^10.4.0",
+    "@nuxtjs/web-vitals": "^0.2.7",
+    "@pinia/nuxt": "^0.11.3",
+    "@sentry/nuxt": "^10.57.0",
+    "@tanstack/vue-table": "^8.21.3",
+    "@vee-validate/zod": "^4.15.1",
+    "@vueuse/core": "^14.3.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "embla-carousel-vue": "^8.6.0",
+    "nuxt": "^4.0.0",
+    "nuxt-authorization": "^0.3.5",
+    "nuxt-oidc-auth": "^1.0.0-beta.11",
+    "nuxt-openapi-hyperfetch": "^2.0.4",
+    "pinia": "^3.0.4",
+    "pinia-plugin-unstorage": "^1.0.0-beta.1",
+    "reka-ui": "^2.9.9",
+    "shadcn-vue": "^2.7.4",
+    "tailwind-merge": "^3.6.0",
+    "tw-animate-css": "^1.4.0",
+    "vaul-vue": "^0.4.1",
+    "vee-validate": "^4.15.1",
+    "vue": "^3.5.13",
+    "vue-input-otp": "^0.3.2",
+    "vue-sonner": "^2.0.9",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@iconify-json/radix-icons": "^1.2.6",
+    "@iconify/vue": "^5.0.1",
+    "@nuxtjs/color-mode": "^4.0.1",
+    "@tailwindcss/vite": "^4.0.0",
+    "@vite-pwa/nuxt": "^1.1.1",
+    "shadcn-nuxt": "^2.5.1",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.2"
+  }
+}
